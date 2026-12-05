@@ -10,6 +10,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0041-first-missing-positive](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0041-first-missing-positive/) | Hard |
 | [0059-spiral-matrix-ii](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0059-spiral-matrix-ii/) | Medium |
+| [0063-unique-paths-ii](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0063-unique-paths-ii/) | Medium |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0154-find-minimum-in-rotated-sorted-array-ii/) | Hard |
 | [0198-house-robber](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0198-house-robber/) | Medium |
 | [0215-kth-largest-element-in-an-array](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
@@ -153,6 +154,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0062-unique-paths](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0062-unique-paths/) | Medium |
+| [0063-unique-paths-ii](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0063-unique-paths-ii/) | Medium |
 | [0070-climbing-stairs](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0070-climbing-stairs/) | Easy |
 | [0115-distinct-subsequences](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0115-distinct-subsequences/) | Hard |
 | [0198-house-robber](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0198-house-robber/) | Medium |
@@ -213,6 +215,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0059-spiral-matrix-ii](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0059-spiral-matrix-ii/) | Medium |
+| [0063-unique-paths-ii](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0063-unique-paths-ii/) | Medium |
 | [0867-transpose-matrix](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0867-transpose-matrix/) | Easy |
 | [1572-matrix-diagonal-sum](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/1572-matrix-diagonal-sum/) | Easy |
 | [1631-path-with-minimum-effort](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/1631-path-with-minimum-effort/) | Medium |
