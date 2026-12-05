@@ -77,6 +77,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0002-add-two-numbers/) | Medium |
+| [0062-unique-paths](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0062-unique-paths/) | Medium |
 | [0069-sqrtx](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0069-sqrtx/) | Easy |
 | [0070-climbing-stairs](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0070-climbing-stairs/) | Easy |
 | [0367-valid-perfect-square](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0367-valid-perfect-square/) | Easy |
@@ -151,6 +152,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0062-unique-paths](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0062-unique-paths/) | Medium |
 | [0070-climbing-stairs](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0070-climbing-stairs/) | Easy |
 | [0115-distinct-subsequences](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0115-distinct-subsequences/) | Hard |
 | [0198-house-robber](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0198-house-robber/) | Medium |
@@ -513,4 +515,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0070-climbing-stairs/) | Easy |
+## Combinatorics
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0062-unique-paths](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0062-unique-paths/) | Medium |
 <!---LeetCode Topics End-->
