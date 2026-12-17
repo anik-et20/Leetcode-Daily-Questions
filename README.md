@@ -260,6 +260,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0112-path-sum](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0112-path-sum/) | Easy |
 | [0199-binary-tree-right-side-view](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0207-course-schedule](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0207-course-schedule/) | Medium |
+| [0547-number-of-provinces](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0547-number-of-provinces/) | Medium |
 | [0662-maximum-width-of-binary-tree](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 | [0743-network-delay-time](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0743-network-delay-time/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0802-find-eventual-safe-states/) | Medium |
@@ -322,6 +323,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0230-kth-smallest-element-in-a-bst](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0257-binary-tree-paths](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0257-binary-tree-paths/) | Easy |
+| [0547-number-of-provinces](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0547-number-of-provinces/) | Medium |
 | [0662-maximum-width-of-binary-tree](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 | [0743-network-delay-time](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0743-network-delay-time/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0802-find-eventual-safe-states/) | Medium |
@@ -458,6 +460,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0207-course-schedule/) | Medium |
+| [0547-number-of-provinces](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0547-number-of-provinces/) | Medium |
 | [0743-network-delay-time](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0743-network-delay-time/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0841-keys-and-rooms](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0841-keys-and-rooms/) | Medium |
@@ -467,6 +470,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0547-number-of-provinces](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0547-number-of-provinces/) | Medium |
 | [1584-min-cost-to-connect-all-points](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
