@@ -582,5 +582,6 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0175-combine-two-tables](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0175-combine-two-tables/) | Easy |
 | [0183-customers-who-never-order](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0183-customers-who-never-order/) | Easy |
+| [0584-find-customer-referee](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/0584-find-customer-referee/) | Easy |
 | [1757-recyclable-and-low-fat-products](https://github.com/anik-et20/Leetcode-Daily-Questions/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
 <!---LeetCode Topics End-->
